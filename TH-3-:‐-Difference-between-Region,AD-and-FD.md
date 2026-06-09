@@ -13,4 +13,4 @@ All 3 AD should be in differet areas with different powersupply,networking and a
 
 # FD
 
-## A logical grouping of hardware within an AD.Protection against hardware failures
+## A logical grouping of hardware within an AD.Protection against hardware failures.Every AD have 3 FD such that if one server have problem other servers can still perform.
