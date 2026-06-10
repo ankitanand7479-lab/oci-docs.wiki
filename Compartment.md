@@ -1,1 +1,0 @@
-## A Compartment is a logical container used to organize, isolate, and control access to cloud resources.
