@@ -8,4 +8,9 @@
 
 # How we add Users in the tenancy
 
- ## click on nevigation menu then click on users
+ ## click on nevigation menu then click on identity and security
+
+<img width="481" height="842" alt="image" src="https://github.com/user-attachments/assets/3905498f-2334-478f-a06f-5538bf569c86" />
+<img width="481" height="842" alt="image" src="https://github.com/user-attachments/assets/3905498f-2334-478f-a06f-5538bf569c86" />
+
+
