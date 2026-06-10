@@ -11,6 +11,9 @@
  ## click on nevigation menu then click on identity and security
 
 <img width="481" height="842" alt="image" src="https://github.com/user-attachments/assets/3905498f-2334-478f-a06f-5538bf569c86" />
-<img width="481" height="842" alt="image" src="https://github.com/user-attachments/assets/3905498f-2334-478f-a06f-5538bf569c86" />
+
+## After that there is a domain option in identity option click on domain
+
+<img width="1015" height="929" alt="image" src="https://github.com/user-attachments/assets/23ebd897-6e74-42ba-a920-91b8abb7f448" />
 
 
