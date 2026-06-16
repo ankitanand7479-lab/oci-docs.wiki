@@ -1,5 +1,15 @@
 ## Creating a policy in OCI  means defining who can access what resources and what actions they can perform.
 
-For create a policy click on navigation menu then click on identity and security and in the identity option there is a optin of policy click on that
+For create a policy click on navigation menu then click on identity and security and in the identity option there is a option of policy click on that
 
 <img width="1908" height="840" alt="image" src="https://github.com/user-attachments/assets/5a3d4aac-26a6-4a4f-a957-488154ba23a1" />
+
+click on policy and select your compartment
+
+<img width="947" height="662" alt="image" src="https://github.com/user-attachments/assets/7b65b0ef-d13e-42f4-ba46-2bab71785a58" />
+
+then we have to click on create policy
+
+<img width="1907" height="872" alt="image" src="https://github.com/user-attachments/assets/09e80e44-2997-47a7-83a4-5d1c9adba57f" />
+
+And after create policy we have to write policy in statement section
