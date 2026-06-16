@@ -13,3 +13,6 @@ then we have to click on create policy
 <img width="1907" height="872" alt="image" src="https://github.com/user-attachments/assets/09e80e44-2997-47a7-83a4-5d1c9adba57f" />
 
 And after create policy we have to write policy in statement section
+
+<img width="841" height="686" alt="image" src="https://github.com/user-attachments/assets/ff6c762a-ad10-40c0-8f8a-e6e5502a4ac5" />
+
