@@ -16,6 +16,15 @@
 
 <img width="1015" height="929" alt="image" src="https://github.com/user-attachments/assets/23ebd897-6e74-42ba-a920-91b8abb7f448" />
 
+click on domain after that you have to click on default (remember-always select your root compartment created when you create tenancy)
+
+<img width="1717" height="803" alt="image" src="https://github.com/user-attachments/assets/8d5dc0f0-cbe3-4e0c-ba62-9cc4c5a272d2" />
+
+
+
+
+
+
 
 
 
