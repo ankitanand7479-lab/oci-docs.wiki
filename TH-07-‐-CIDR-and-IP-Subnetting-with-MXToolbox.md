@@ -20,7 +20,7 @@ Now click on drop down menu
 
 Now you can select CIDR according to your needs for IP
 
-## If we click on /31 you can see all the output details 
+## If we click on /31 we can see all the output details 
 
 <img width="1081" height="592" alt="image" src="https://github.com/user-attachments/assets/cce58eca-a037-43eb-b16f-314a277f3a6a" />
 
