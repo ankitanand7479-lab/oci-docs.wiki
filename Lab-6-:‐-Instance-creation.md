@@ -16,4 +16,11 @@ Now you have to fill all the parameters
 
 <img width="1913" height="870" alt="image" src="https://github.com/user-attachments/assets/7c66dee8-6298-4c46-979f-8a59ae0dd4b0" />
 
+you can change name
+
+## Then select image Oracle linux as it is free to use
+
+<img width="1457" height="710" alt="image" src="https://github.com/user-attachments/assets/c1641bac-c72f-4e8b-9ddd-e9194f76a82b" />
+
+## Then click next it comes security we donot need to change anything in security.So we click on next after next in network option
 
