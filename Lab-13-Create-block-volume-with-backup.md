@@ -15,6 +15,7 @@ always check your instance if you have instance in AD1 then you have to select A
 
 <img width="547" height="477" alt="image" src="https://github.com/user-attachments/assets/c3beba6d-4532-4e0b-a914-70783c6f2bfb" />
 
+
 ## you can see block volume is created
 
 <img width="1591" height="833" alt="image" src="https://github.com/user-attachments/assets/c5641843-1f2b-4af4-884c-2e8c856e7fd7" />
@@ -83,7 +84,92 @@ you will see after running this command that only block volume is present and fo
 ```
 <img width="806" height="517" alt="image" src="https://github.com/user-attachments/assets/2b993a16-9d5f-4030-b831-8caa2a320337" />
 
-## 
+## now run m for help
+<img width="757" height="773" alt="image" src="https://github.com/user-attachments/assets/62e9e707-3d9a-4ff3-8f7e-8975b4a7269a" />
+it will show what step you wnt do do next
+
+## now next step is to do partition for that we have to type n as shown after typing m
+<img width="660" height="127" alt="image" src="https://github.com/user-attachments/assets/edbc495f-1b6e-4a9a-9554-91ccd19aad9d" />
+
+## it is asking which type of partition you need we have to choose primary so type p for that when we hit enter it will ask partition no. by default it is 1 so we will go default
+<img width="505" height="85" alt="image" src="https://github.com/user-attachments/assets/3a92cb9f-f37b-4270-bd38-fba1d549fdcb" />
+
+## now enter 2048 bits 
+<img width="911" height="47" alt="image" src="https://github.com/user-attachments/assets/286e5841-016b-4b06-8c10-90f3f79e42d3" />
+
+## now hit enter it will take it default and you will see new partition is created
+<img width="918" height="116" alt="image" src="https://github.com/user-attachments/assets/1eaab8b2-2d17-481f-aec3-c31d226dd83b" />
+
+## now write w 
+<img width="577" height="142" alt="image" src="https://github.com/user-attachments/assets/23d8bfca-adc0-4941-b0ce-fce911124ecc" />
+
+# now we have to create physical volume for that we have to run command as follow
+```
+    pvcreate /dev/sdb1
+```
+<img width="597" height="93" alt="image" src="https://github.com/user-attachments/assets/97ac6451-59c8-4916-950a-f61f2bc5eb38" />
+
+for cross check it is created or not we have to run a command
+```
+pvdisplay /dev/sdb1
+```
+<img width="675" height="286" alt="image" src="https://github.com/user-attachments/assets/d738db77-a67d-403c-b362-0678e6e89dee" />
+
+now we will see physical volume after running this command
+
+<img width="665" height="280" alt="image" src="https://github.com/user-attachments/assets/df831613-d0aa-408f-9440-b089bc0056f9" />
+
+## now create physical volume group
+```
+vgcreate vg_u01 /dev/sdb1
+```
+<img width="600" height="91" alt="image" src="https://github.com/user-attachments/assets/2d07e505-428b-477f-87da-60dfc40a3eb0" />
+
+for see it is created or not 
+```
+   vgdisplay vg_u01
+```
+<img width="695" height="462" alt="image" src="https://github.com/user-attachments/assets/ca36ef4f-ef88-4f63-9692-c383cd24ec52" />
+
+now create logical volume and map it to our volume group
+```
+ lvcreate -l 12799 -n lv_u01 vg_u01
+```
+<img width="770" height="72" alt="image" src="https://github.com/user-attachments/assets/5d812f36-49a6-4967-b675-0e862978eb6f" />
+
+for check the size of created lv run lsblk command
+
+<img width="655" height="248" alt="image" src="https://github.com/user-attachments/assets/02fb1cb0-e6f1-420a-9c69-7ea828bc711b" />
+
+there is one more command for looking particular logical volume
+```
+ ls -l /dev/mapper/vg_u01-lv_u01
+```
+<img width="762" height="60" alt="image" src="https://github.com/user-attachments/assets/a1c5030a-96e2-42c1-b400-7da08fe133e0" />
+
+## now format the logical volume using following command
+```
+mkfs.ext4 /dev/mapper/vg_u01-lv_u01 
+```
+<img width="918" height="343" alt="image" src="https://github.com/user-attachments/assets/a814de42-8ced-4e6f-8a06-5f61e521c9ac" />
+
+create a directory and mount logical volume
+```
+mkdir /u01
+```
+now mount the file system
+```
+mount –t ext4 /dev/mapper/vg_u01-lv_u01 /u01
+```
+<img width="485" height="46" alt="image" src="https://github.com/user-attachments/assets/d8fde0c3-77f7-4f3d-a6d0-27db14f6d04f" />
+
+for permanently mount command follow the command
+```
+  vi /etc/fstab
+```
+
+
+
 
 
 
