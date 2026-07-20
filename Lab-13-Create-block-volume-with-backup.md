@@ -47,6 +47,44 @@ after thed there is 2 option 1-iSCSI( is attached to any type of instance excep 
 
 <img width="581" height="405" alt="image" src="https://github.com/user-attachments/assets/2dfd45bd-0ff8-4794-ae5b-27a188b30b7b" />
 
+## now we have to run the iSCSI command for that we have to open putty first and run lsblk command
+lsblk(it is a command for list of blobk volume)
+
+<img width="820" height="506" alt="image" src="https://github.com/user-attachments/assets/e86403dc-ee52-48f4-943c-0a097867e1ea" />
+
+you will see after running this command that only block volume is present and for attaching block volume follow given steps
+
+## open instance click storage 
+
+<img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/03376349-8f8e-4194-a261-17e7bd868772" />
+
+## there is 3dots in block volume you can see iSCSI commands and information click on this and you can see commands for connect and disconnect
+
+<img width="1527" height="792" alt="image" src="https://github.com/user-attachments/assets/f6ee2052-64e0-46cb-a441-6a65c8db5e50" />
+
+## now copy the connected command and paste it in to the putty 
+
+<img width="820" height="495" alt="image" src="https://github.com/user-attachments/assets/ae3e13b6-5ef8-4436-9f83-4dc5158aaa81" />
+
+## after running this command and again run lsblk command you will see 
+
+<img width="1437" height="310" alt="image" src="https://github.com/user-attachments/assets/16170ab1-b0f1-485b-8d8d-08d8a6f0fca3" />
+
+## run the command df -h it will show volume if it is not showing then you have to mount this volume for use
+
+<img width="825" height="510" alt="image" src="https://github.com/user-attachments/assets/7f4d1bbd-2842-4fa6-b261-d02feed8e3e4" />
+
+# Mounting block volume to command
+
+## run some command for mounting
+ first formate disk
+```
+    fdisk /dev/sdb
+```
+<img width="806" height="517" alt="image" src="https://github.com/user-attachments/assets/2b993a16-9d5f-4030-b831-8caa2a320337" />
+
+## 
+
 
 
 
