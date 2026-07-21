@@ -167,11 +167,29 @@ for permanently mount command follow the command
 ```
   vi /etc/fstab
 ```
+<img width="937" height="703" alt="image" src="https://github.com/user-attachments/assets/6684343c-f6a4-4c13-a16a-eb68313ba460" />
+this page will open
+
+for edit this page press Shift and i
+after that write command as below
+```
+     /dev/mapper/vg_u01-lv_u01  /u01  ext4  defaults,_netdev,nofail 0 2
+```
+and press enter after enter press Esc botton and write a command as below
+```
+ :wq!
+```
+
 after mount we can check if it mount properly or not by use of command 
 ```
   mount -a
 ```
-and after that reboot the server by "sudo - root" command 
+<img width="820" height="342" alt="image" src="https://github.com/user-attachments/assets/fd6ffefc-453f-44f6-bde9-a8a81367117d" />
+hera we can see
+
+and after that reboot the server by "sudo su - root" command and check 
+<img width="783" height="327" alt="image" src="https://github.com/user-attachments/assets/3407e433-fa37-4b2c-a16b-32338d0066ef" />
+
 
 
 
