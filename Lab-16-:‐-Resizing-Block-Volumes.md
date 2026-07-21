@@ -1,6 +1,6 @@
 ## When we change the Block volume first change it in console level and then putty so there are some step for it as follow
 
-## firt open block volume
+## first open block volume
 <img width="870" height="783" alt="image" src="https://github.com/user-attachments/assets/f5b5791c-b1f9-4078-862a-baaae1ce9e32" />
 
 ## there is a option of edit click on that
