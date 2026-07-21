@@ -167,7 +167,11 @@ for permanently mount command follow the command
 ```
   vi /etc/fstab
 ```
-
+after mount we can check if it mount properly or not by use of command 
+```
+  mount -a
+```
+and after that reboot the server by "sudo - root" command 
 
 
 
