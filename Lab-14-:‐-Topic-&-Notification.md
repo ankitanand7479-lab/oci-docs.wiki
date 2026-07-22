@@ -8,7 +8,7 @@
 <img width="557" height="646" alt="image" src="https://github.com/user-attachments/assets/c1134b0a-6cc1-4e4e-821c-fb58fcdd386b" />
  we always creat topic on root because if we create topic on root so every users which is related to any compartment whatever services we want to created we can add
 
-## After that cick on create topic the fill all the parameter
+## After that click on create topic the fill all the parameter
 <img width="1916" height="747" alt="image" src="https://github.com/user-attachments/assets/26220c72-c7a3-4ad4-9ee7-589c963f566a" />
 
 ## After filling parameter click on create and you will see page given beolw
