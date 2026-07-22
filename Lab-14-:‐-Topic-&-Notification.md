@@ -1,7 +1,7 @@
 ## Topic
- it is like a creating a services so whenever happen in the future a group of people get notification and they can imidiatly star a work on that
+ It is like a creating a services so whenever happen in the future a group of people get notification and they can imidiatly star a work on that
 
-## For creating the topic juct click on the navigation menu and developer service
+## For creating the topic just click on the navigation menu and developer service
 <img width="661" height="827" alt="image" src="https://github.com/user-attachments/assets/8dcad254-62d6-4ac5-9b6c-1b54cb973451" />
 
 ## In the application integration there is a option of notification click on that
