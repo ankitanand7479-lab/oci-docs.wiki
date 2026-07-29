@@ -58,7 +58,22 @@ then click on close you can see in object option it is uploaded
 <img width="1532" height="857" alt="image" src="https://github.com/user-attachments/assets/856fa173-1ce6-4d82-89dd-62b20fb8fd29" />
 now copy this url and send it to the person you want to
 
+## Policies
+ there is so many policies in a bucket which we use it it can save cost
 
+## lifecycle policy rule
+
+1.click on policy in bucket
+
+<img width="1526" height="435" alt="image" src="https://github.com/user-attachments/assets/736fad39-ad6d-438c-8380-065c1c257bc2" />
+
+2. now click on create rules and fill all parameters and click create rules
+
+<img width="1587" height="702" alt="image" src="https://github.com/user-attachments/assets/0830ebbe-8756-49d7-a974-23c053afe482" />
+
+## retention rule
+
+in this rule you cant delete objects and their metadata, or delete buckets, until the retention duration expires, or the retention rule is deleted.
 
 
 
