@@ -27,3 +27,42 @@ so whatever services we are using the keys there are two option available in the
 1- Oracle managed key :- it means the key will managed by orcle itself and there is a guarantee from oracle to give you assurance that there is no dat theft
 
 2- Customer managed key :- In this case we need to create the specific key and we will replace that particular key with the oracle managed key
+
+##  Encrypt Block volume with Custom managed keys
+
+There is an option of Encryption key in block volume click on that
+
+<img width="1918" height="877" alt="image" src="https://github.com/user-attachments/assets/6761eadc-346b-4d95-8554-5f7a64e9dc82" />
+
+Click on assign
+
+<img width="1556" height="892" alt="image" src="https://github.com/user-attachments/assets/bee417d4-1217-4265-abd5-642224c4d1b3" />
+
+now select the vault and select the key
+
+<img width="1547" height="883" alt="image" src="https://github.com/user-attachments/assets/df0d2b00-541d-4fa0-8dee-156ef9a0987c" />
+
+and click on assign
+
+## Encrypt Boot volume with Custom managed keys
+
+The same way we did in block volume we will do in boot volume too
+
+<img width="1531" height="861" alt="image" src="https://github.com/user-attachments/assets/d14460c0-6492-4094-9d07-bcc221d59f00" />
+
+and click on assign
+
+## Encrypt object storage with Custom managed keys
+
+Click on navigation menu then click on storage then in the section of object storage click on bucket
+
+<img width="1919" height="839" alt="image" src="https://github.com/user-attachments/assets/a1fa7b83-8cf4-4197-bc7b-01f0f954ac5f" />
+
+then click on bucket you created and in Encryption key section click on assign key
+
+<img width="1594" height="714" alt="image" src="https://github.com/user-attachments/assets/fd9f3ce1-27fb-4df8-9701-2cb63945684f" />
+
+after that fill all parameters and click on assign
+
+<img width="1537" height="863" alt="image" src="https://github.com/user-attachments/assets/19332bdf-4d7a-4759-b13a-d7ae367514cb" />
+
