@@ -44,6 +44,9 @@ now select the vault and select the key
 
 and click on assign
 
+<img width="1572" height="762" alt="image" src="https://github.com/user-attachments/assets/7c4084b5-22c5-43ad-8a28-9c734a5ee722" />
+
+
 ## Encrypt Boot volume with Custom managed keys
 
 The same way we did in block volume we will do in boot volume too
@@ -51,6 +54,32 @@ The same way we did in block volume we will do in boot volume too
 <img width="1531" height="861" alt="image" src="https://github.com/user-attachments/assets/d14460c0-6492-4094-9d07-bcc221d59f00" />
 
 and click on assign
+
+when we click on assign we get an error msg 
+
+<img width="1587" height="269" alt="image" src="https://github.com/user-attachments/assets/040f4a1c-c96f-41a5-a0d0-598ade13fcb8" />
+ 
+So we need to create a policy 
+
+click on Identity & Security and then policy
+
+and create a policy as below
+
+<img width="1914" height="872" alt="image" src="https://github.com/user-attachments/assets/8d907f56-c9ca-4e93-b40b-7dab55417644" />
+
+ write Policy Builder statement as below
+
+```
+Allow service blockstorage to use keys in compartment hub_compute_and_storage_compartment
+```
+
+<img width="1903" height="756" alt="image" src="https://github.com/user-attachments/assets/b57565bb-9135-4c22-826b-b063a4d39953" />
+
+now again we try to assign as we did 
+
+<img width="1567" height="696" alt="image" src="https://github.com/user-attachments/assets/3ecdef56-7aa7-4674-bc4d-90feefad2294" />
+
+here we did it
 
 ## Encrypt object storage with Custom managed keys
 
