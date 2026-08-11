@@ -1,0 +1,28 @@
+Rotate key means you can set a time period after a period of time the new key will generate and it will lock your data or it will encrypt your data. If we change the key it will not harm your thing whatever we save in particular vault
+
+Benifit:- If we rotate the key that particular key anyone have right now is of no use anyone cannot use and access the vault.So for the safety of the services or the safety of the pssword for the keyand for the thingssaved in the vaults we just rotate the key after a perion of time
+
+How can we do it??
+
+Go into the particular vault you want to click on the 3 dot and click on rotate key
+
+<img width="1919" height="858" alt="image" src="https://github.com/user-attachments/assets/a38be9cf-c5de-4e09-800a-ebc7394446fe" />
+
+click on rotate key option
+
+<img width="1540" height="901" alt="image" src="https://github.com/user-attachments/assets/65914c25-bfb9-44ce-9bf2-09c90d3ad815" />
+
+After rotation key it shows enable and it rotates 
+
+Now click on 3 dots and there is a option of view key details. If you click here there you will see the version click on that you will see the key
+
+<img width="1573" height="769" alt="image" src="https://github.com/user-attachments/assets/ccafe6fe-6df7-4bcf-b436-e8c1ffef6cae" />
+
+<img width="1594" height="812" alt="image" src="https://github.com/user-attachments/assets/8efbe97a-0c85-4824-96a8-201e3c8f7007" />
+
+so whatever services we are using the keys there are two option available in the oci 
+1:- Oracle managed key
+2:- Customer managed key
+
+1- Oracle managed key :- it means the key will managed by orcle itself and there is a guarantee from oracle to give you assurance that there is no dat theft
+2- Customer managed key :- In this case we need to create the specific key and we will replace that particular key with the oracle managed key
