@@ -25,4 +25,5 @@ so whatever services we are using the keys there are two option available in the
 2:- Customer managed key
 
 1- Oracle managed key :- it means the key will managed by orcle itself and there is a guarantee from oracle to give you assurance that there is no dat theft
+
 2- Customer managed key :- In this case we need to create the specific key and we will replace that particular key with the oracle managed key
