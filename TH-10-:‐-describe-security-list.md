@@ -15,7 +15,8 @@ There are terms
 2.Port:-Its like flt no. it means we are giving a specific destination specific where you want to go
 
 eg:- http:-The port no. is 80
-     https:- The port no. is 443 (it is not a secure website)
+
+     https:- The port no. is 443 (it is a secure website)
 
 4.Protocol:-It means what are the rules you need to follow,what is the language you can understand.There are three protocol in cloud 
 
