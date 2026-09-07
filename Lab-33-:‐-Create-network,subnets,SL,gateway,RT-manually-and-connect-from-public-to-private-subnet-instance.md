@@ -166,3 +166,5 @@ the rule is (it is in public subnet)
 
 
 
+
+
