@@ -151,6 +151,15 @@ here we can see that it is not working so we have add egress rule in public subn
 
 <img width="808" height="501" alt="image" src="https://github.com/user-attachments/assets/7464652e-b1fb-47ec-b025-a3b54d795c3b" />
 
+after adding some rules in ingress and ingress it is working
+
+<img width="807" height="485" alt="image" src="https://github.com/user-attachments/assets/e3547431-08b4-41a0-959b-965f2892c7b8" />
+
+the rule is (it is in public subnet)
+
+<img width="1596" height="722" alt="image" src="https://github.com/user-attachments/assets/743ae83e-e218-4b19-8918-060943171d9c" />
+
+<img width="1583" height="542" alt="image" src="https://github.com/user-attachments/assets/7d0aa0a7-e715-413c-a87f-4c857360c847" />
 
 
 
